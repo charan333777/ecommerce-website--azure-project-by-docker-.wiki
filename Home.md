@@ -10,4 +10,14 @@ This can be useful to the peoples who what to know more about how a website can 
 #Step:1
                 ** Forking git repo from docker to local then pushing it to our git repo **
 
+https://github.com/dockersamples/example-voting-app - This is the link to open-project that is created by Docker 
+
+* One thing to know when you are forking, If you are forking into your repo from othere then there would be no issue. But if you are forking (downloading) to your local pc then want to push to your remote repo then fallow this steps to avoid confusion 
+ 
+click on link => code => select download ZIP => extract file => there you find file in the file "move the main file form it and make it separate file  " => work on that file 
+
+** Remove .gitfile from voting-app file **
+
+Now use git command to push you local repo to remote repo in this case I will push my code to Azure devops repo
+
 
