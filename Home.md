@@ -29,4 +29,7 @@ In this step I used these git commands
  * git push --set-upstream origin master
 after these steps I pushed all my voting-app code to azure repo 
 
+**This how it look like**
+![repo-look-img](https://github.com/charan333777/ecommerce-website--azure-project-by-docker-/blob/main/repo-image.jpg)
+
 
