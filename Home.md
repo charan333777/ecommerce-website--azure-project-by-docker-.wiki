@@ -61,4 +61,7 @@ there are the steps
 ![](https://github.com/charan333777/ecommerce-website--azure-project-by-docker-/blob/main/Screenshot%202024-07-27%20170150.jpg) 
 ![](https://github.com/charan333777/ecommerce-website--azure-project-by-docker-/blob/main/Screenshot%202024-07-27%20170227.jpg)
 ![](https://github.com/charan333777/ecommerce-website--azure-project-by-docker-/blob/main/Screenshot%202024-07-27%20170255.jpg)
+
+These the built image file that sent to the ACR after built by running azure pipeline
+
 ![](https://github.com/charan333777/ecommerce-website--azure-project-by-docker-/blob/main/Screenshot%202024-07-27%20170434.jpg)
