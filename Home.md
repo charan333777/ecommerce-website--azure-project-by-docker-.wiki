@@ -14,6 +14,18 @@ https://github.com/dockersamples/example-voting-app - This is the link to open-p
 
 * One thing to know when you are forking, If you are forking into your repo from othere then there would be no issue. But if you are forking (downloading) to your local pc then want to push to your remote repo then fallow this steps to avoid confusion 
 
+
+
+Now we need to create a pipeline for each module, where in this project we have 3(voting, result, work) and also these are written in different languages
+
+for this project we store the built image in ACR (Azure Container Registry)
+for that fist we create ACR 
+Steps:
+         * Create Resource group and select >> Registry name (shod be unic) >> Location >> Pricing plan (in this standard used) >> if you want give tag >>                 click on review and create  
+
+
+ 
+
  
 click on link => code => select download ZIP => extract file => there you find file in the file "move the main file form it and make it separate file  " => work on that file 
 
