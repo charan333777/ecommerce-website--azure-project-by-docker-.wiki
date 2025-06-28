@@ -48,6 +48,7 @@ after these steps I pushed all my voting-app code to azure repo
 
 
 
+Now we are going to Create Continuous Integration(CI)
 
 
 Now we need to create a pipeline for each module, where in this project we have 3(voting, result, work) and also these are written in different languages
