@@ -2,7 +2,16 @@ Welcome to the eCommerce-website--azure-project-by-docker- wiki!
   
 **Aim ** of the project to make eCommerce-website created by docker to publish by using Azure services 
 
-This can be useful to the peoples who what to know more about how a website can be publish through azure servies and how to create CI/CD pipelines through azure DevOps  (to make deployment process smooth and easy)
+This can be useful to the peoples who what to know more about how a website can be publish through azure services and how to create CI/CD pipelines through azure DevOps  (to make deployment process smooth and easy)
+This repo is updates regularly 
+
+In 1st phase I am going to deploy a website which is developed by docker team by using 
+Cloud Azure Services
+Azure DevOps - CI
+Argocd - CD
+Azure Kubernetes Services - Hosting website
+
+In this phase we try to host website in easier way later on we add add some extra services or tools   
 
 
 ## Let's Get Start 
